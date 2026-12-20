@@ -29,7 +29,7 @@ module.exports = {
                 monochromeImage: './assets/images/adaptive-icon-foreground.png',
                 backgroundColor: '#000',
             },
-            package: IS_DEV ? 'com.Vali98.ChatterUIDev' : 'com.Vali98.ChatterUI',
+            package: IS_DEV ? 'com.mominmanzoordotcom.venunixai' : 'com.mominmanzoordotcom.venunixai',
             userInterfaceStyle: 'dark',
             blockedPermissions:
                 DISTRIBUTION === 'googlePlay' ? ['android.permission.SYSTEM_ALERT_WINDOW'] : [],
