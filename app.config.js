@@ -3,7 +3,7 @@ const DISTRIBUTION = process.env.EXPO_PUBLIC_DISTRIBUTION === 'googlePlay' ? 'go
 
 module.exports = {
     expo: {
-        name: IS_DEV ? 'ChatterUI (DEV)' : 'ChatterUI',
+        name: IS_DEV ? 'VENUNIX AI  (DEV)' : 'VENUNIX AI BY MOMIN MANZOOR',
         newArchEnabled: true,
         slug: 'ChatterUI',
         version: '0.11.0-beta2',
