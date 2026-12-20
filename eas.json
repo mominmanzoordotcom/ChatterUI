@@ -30,7 +30,7 @@
                 "buildType": "apk"
             },
             "env": {
-                "ANDROID_SDK_ROOT": "/point this to your Android SDK directory",
+            
                 "APP_VARIANT": "production",
                 "EXPO_PUBLIC_DISTRIBUTION": "direct"
             },
